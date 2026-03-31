@@ -6,6 +6,7 @@ module.exports = {
     extend: {
       animation: {
         meteor: "meteor 5s linear infinite",
+         border: "#1757d6",
       },
       keyframes: {
         meteor: {
